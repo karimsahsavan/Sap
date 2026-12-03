@@ -18,9 +18,9 @@ jobs:
       - name: Extract Android project ZIP
         shell: bash
         run: |
-          ARCHIVE="$(find . -maxdepth 2 -type f -name 'sap-store-android-app-source-v2.zip' -print -quit)"
+          ARCHIVE="$(find . -maxdepth 2 -type f -name 'A.zip' -print -quit)"
           if [ -z "$ARCHIVE" ]; then
-            echo "ERROR: sap-store-android-app-source-v2.zip was not found in the repository."
+            echo "ERROR: A.zip was not found in the repository."
             exit 1
           fi
           mkdir -p android-source
